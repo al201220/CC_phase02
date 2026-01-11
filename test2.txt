@@ -1,0 +1,4 @@
+start
+intnum a
+a = ;
+end
